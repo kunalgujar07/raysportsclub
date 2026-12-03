@@ -4,7 +4,7 @@ import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js
 // SUPABASE CONFIGURATION
 // =====================================
 
-const SUPABASE_URL = "https://pscgoxlsumstfpdzkkvy.supabase.co";
+const SUPABASE_URL = "https://tnllswlbenbhqeznezzg.supabase.co";
 
 const SUPABASE_ANON_KEY =
 "sb_publishable_ZWZBpQ8Pdp1Ewp2jKEtd-w_9p-OUjli";
