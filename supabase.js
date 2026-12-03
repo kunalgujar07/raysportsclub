@@ -7,7 +7,7 @@ import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js
 const SUPABASE_URL = "https://tnllswlbenbhqeznezzg.supabase.co";
 
 const SUPABASE_ANON_KEY =
-"sb_publishable_ZWZBpQ8Pdp1Ewp2jKEtd-w_9p-OUjli";
+"sb_publishable_67kF9HnPvQsKXVEzbgFv-g_tHa5crxh";
 
 // =====================================
 // CREATE CLIENT
