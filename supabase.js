@@ -29,7 +29,7 @@ const supabase = createClient(
 // STORAGE BUCKET
 // =====================================
 
-export const BUCKET_NAME = "club_media";
+export const BUCKET_NAME = "CLUB_MEDIA";
 
 // =====================================
 // EXPORT CLIENT
